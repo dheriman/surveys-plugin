@@ -1,0 +1,9 @@
+{
+  "name": "surveys",
+  "description": "B2B SaaS survey design playbook — covers the full customer journey from prospect to churn, plus internal RevOps feedback. Includes question banks, statistical guidance, UI patterns, and data routing playbooks.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Danny Heriman"
+  },
+  "keywords": ["surveys", "b2b", "saas", "revops", "nps", "csat", "ces", "customer-success", "customer-journey"]
+}
